@@ -1,0 +1,106 @@
+[
+  {
+    "Id": 4,
+    "FirstName": "Kateryna",
+    "Surname": "Koval",
+    "Age": 20,
+    "Gender": 2,
+    "gendersValues": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "Id": 5,
+    "FirstName": "Andriy",
+    "Surname": "Polishchuk",
+    "Age": 18,
+    "Gender": 0,
+    "gendersValues": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "Id": 6,
+    "FirstName": "Sofia",
+    "Surname": "Lysenko",
+    "Age": 19,
+    "Gender": 1,
+    "gendersValues": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "Id": 7,
+    "FirstName": "Vladyslav",
+    "Surname": "Horbenko",
+    "Age": 18,
+    "Gender": 0,
+    "gendersValues": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "Id": 8,
+    "FirstName": "Maria",
+    "Surname": "Rudenko",
+    "Age": 17,
+    "Gender": 1,
+    "gendersValues": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "Id": 9,
+    "FirstName": "Yaroslav",
+    "Surname": "Krut",
+    "Age": 20,
+    "Gender": 0,
+    "gendersValues": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "Id": 10,
+    "FirstName": "Alina",
+    "Surname": "Moroz",
+    "Age": 19,
+    "Gender": 1,
+    "gendersValues": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "Id": 11,
+    "FirstName": "Spotify",
+    "Surname": "LastFM",
+    "Age": 9,
+    "Gender": 1,
+    "gendersValues": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+]

@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aleks\\source\\repos\\laba8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|c:\\users\\aleks\\source\\repos\\laba8\\laba8\\mvvmmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|solutionrelative:laba8\\mvvmmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|c:\\users\\aleks\\source\\repos\\laba8\\laba8\\addstudent.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|solutionrelative:laba8\\addstudent.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|c:\\users\\aleks\\source\\repos\\laba8\\laba8\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|solutionrelative:laba8\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|c:\\users\\aleks\\source\\repos\\laba8\\laba8\\addstudent.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|solutionrelative:laba8\\addstudent.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|c:\\users\\aleks\\source\\repos\\laba8\\laba8\\jsonser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|solutionrelative:laba8\\jsonser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|c:\\users\\aleks\\source\\repos\\laba8\\laba8\\deser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|solutionrelative:laba8\\deser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|c:\\users\\aleks\\source\\repos\\laba8\\laba8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|solutionrelative:laba8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|c:\\users\\aleks\\source\\repos\\laba8\\laba8\\relaycommand .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|solutionrelative:laba8\\relaycommand .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|c:\\users\\aleks\\source\\repos\\laba8\\laba8\\ser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F29DB04-EEBE-4BE2-9FE2-C8BF7EF23619}|laba8\\laba8.csproj|solutionrelative:laba8\\ser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\bin\\Debug\\net8.0-windows\\Content\\student.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:laba8\\bin\\Debug\\net8.0-windows\\Content\\student.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "student.json",
+              "DocumentMoniker": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\bin\\Debug\\net8.0-windows\\Content\\student.json",
+              "RelativeDocumentMoniker": "laba8\\bin\\Debug\\net8.0-windows\\Content\\student.json",
+              "ToolTip": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\bin\\Debug\\net8.0-windows\\Content\\student.json",
+              "RelativeToolTip": "laba8\\bin\\Debug\\net8.0-windows\\Content\\student.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-27T18:49:18.077Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddStudent.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\AddStudent.xaml.cs",
+              "RelativeDocumentMoniker": "laba8\\AddStudent.xaml.cs",
+              "ToolTip": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\AddStudent.xaml.cs",
+              "RelativeToolTip": "laba8\\AddStudent.xaml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwBIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T19:39:19.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MVVMmodel.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\MVVMmodel.cs",
+              "RelativeDocumentMoniker": "laba8\\MVVMmodel.cs",
+              "ToolTip": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\MVVMmodel.cs",
+              "RelativeToolTip": "laba8\\MVVMmodel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwDAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:33:30.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddStudent.xaml",
+              "DocumentMoniker": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\AddStudent.xaml",
+              "RelativeDocumentMoniker": "laba8\\AddStudent.xaml",
+              "ToolTip": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\AddStudent.xaml",
+              "RelativeToolTip": "laba8\\AddStudent.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-27T19:39:11.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JsonSer.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\JsonSer.cs",
+              "RelativeDocumentMoniker": "laba8\\JsonSer.cs",
+              "ToolTip": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\JsonSer.cs",
+              "RelativeToolTip": "laba8\\JsonSer.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:29:18.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Deser.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\Deser.cs",
+              "RelativeDocumentMoniker": "laba8\\Deser.cs",
+              "ToolTip": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\Deser.cs",
+              "RelativeToolTip": "laba8\\Deser.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:29:18.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RelayCommand .cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\RelayCommand .cs",
+              "RelativeDocumentMoniker": "laba8\\RelayCommand .cs",
+              "ToolTip": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\RelayCommand .cs",
+              "RelativeToolTip": "laba8\\RelayCommand .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:39:12.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ser.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\Ser.cs",
+              "RelativeDocumentMoniker": "laba8\\Ser.cs",
+              "ToolTip": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\Ser.cs",
+              "RelativeToolTip": "laba8\\Ser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:28:57.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\Student.cs",
+              "RelativeDocumentMoniker": "laba8\\Student.cs",
+              "ToolTip": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\Student.cs",
+              "RelativeToolTip": "laba8\\Student.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:20:38.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "laba8\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\aleks\\source\\repos\\laba8\\laba8\\MainWindow.xaml.cs",
+              "RelativeToolTip": "laba8\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:17:32.881Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
